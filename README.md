@@ -1,16 +1,21 @@
 # 3D Endless Runner
 
-A Unity 3D runner prototype that explores automatic forward movement, three-lane movement, jumping, and voice input.
+A Unity 3D runner prototype with code for automatic forward movement, three lanes, jumping, camera follow, and voice commands.
 
-## Gameplay code
+## Open the project
 
-- `PlayerMovement.cs` moves the player forward and exposes methods for lane changes and jumping. The slide method currently logs a message.
-- `CameraFollow.cs` and `VoiceController.cs` are part of the local prototype source.
+1. Clone or download this branch.
+2. In Unity Hub, add the folder containing `Assets/`, `Packages/`, and `ProjectSettings/`. The project was saved in **Unity 6000.1.15f1**.
+3. Open `Assets/Scenes/SampleScene.unity` to inspect the saved scene.
 
-## Unity setup
+## Source files
 
-The local project was saved in **Unity 6000.1.15f1**. Once the project source is available in this branch, open the folder containing `Assets/`, `Packages/`, and `ProjectSettings/` in that version of Unity. The saved scene is `Assets/Scenes/SampleScene.unity`.
+| File | Behavior |
+| --- | --- |
+| `Assets/PlayerMovement.cs` | Moves forward automatically and provides methods for lane changes and jumping. The slide method logs a message. |
+| `Assets/CameraFollow.cs` | Positions the camera relative to an assigned player transform. |
+| `Assets/VoiceController.cs` | Maps the words `left`, `right`, `jump`, and `slide` to player methods using `System.Speech.Recognition`. |
 
-## Project status
+## Current status
 
-The local scene contains a main camera and directional light. The player, track, and script connections still need to be set up before the scene can demonstrate the runner gameplay.
+The saved scene contains a main camera and directional light. A player, track, obstacles, and script connections still need to be set up for a playable scene. Unity compilation and microphone recognition have yet to be verified.
